@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Saúde Sistêmica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Guia de Patologias Comuns</h1>
+        <p>Passe o mouse sobre a doença para ler a descrição clínica detalhada.</p>
+    </header>
+    
+    <main class="grid-container">
+        <section class="system-section">
+            <h2><span class="icon"></span> Sistema Digestório</h2>
+            <div class="doenca-item" data-title="Gastrite" data-info="Inflamação da mucosa que reveste a parede interna do estômago. Pode ser aguda ou crônica, causada por má alimentação, estresse ou pela bactéria H. pylori, gerando queimação e dor abdominal severa.">Gastrite</div>
+            <div class="doenca-item" data-title="Cálculo Biliar" data-info="Conhecido como 'pedra na vesícula', são depósitos endurecidos de fluido digestivo (colesterol ou bilirrubina) que se formam na vesícula biliar, podendo bloquear os dutos e causar dor aguda e icterícia.">Cálculo Biliar</div>
+            <div class="doenca-item" data-title="Refluxo" data-info="Retorno do ácido gástrico para o esôfago devido ao mau funcionamento do esfíncter. O ácido irrita o tecido esofágico, causando azia, tosse seca e sensação de queimação no peito.">Refluxo Gastroesofágico</div>
+        </section>
+
+        <section class="system-section">
+            <h2><span class="icon"></span> Sistema Respiratório</h2>
+            <div class="doenca-item" data-title="Asma" data-info="Doença inflamatória crônica das vias aéreas que causa estreitamento dos brônquios. Isso dificulta a passagem do ar, provocando chiado no peito, falta de ar e crises de tosse recorrentes.">Asma</div>
+            <div class="doenca-item" data-title="Pneumonia" data-info="Infecção que inflama os sacos de ar (alvéolos) nos pulmões. Os alvéolos podem encher-se de pus ou líquido, causando febre, calafrios e dificuldade respiratória que exige atenção médica.">Pneumonia</div>
+            <div class="doenca-item" data-title="Bronquite" data-info="Inflamação dos brônquios, canais que levam oxigênio aos pulmões. A forma crônica é comum em fumantes, resultando em produção excessiva de muco e tosse persistente por meses.">Bronquite</div>
+        </section>
+
+        <section class="system-section">
+            <h2><span class="icon"></span> Sistema Urinário</h2>
+            <div class="doenca-item" data-title="Cálculo Renal" data-info="Massas sólidas feitas de cristais que se formam nos rins. Quando tentam passar pelo ureter, causam cólicas renais intensas, hematúria (sangue na urina) e náuseas.">Cálculo Renal</div>
+            <div class="doenca-item" data-title="Cistite" data-info="Infecção ou inflamação da bexiga, geralmente bacteriana. Causa uma necessidade urgente e frequente de urinar, acompanhada de dor ou ardência na uretra.">Cistite</div>
+            <div class="doenca-item" data-title="Insuficiência Renal" data-info="Condição onde os rins perdem a capacidade de filtrar resíduos do sangue. Pode levar ao acúmulo de toxinas no corpo, exigindo tratamentos como diálise em casos avançados.">Insuficiência Renal</div>
+        </section>
+
+        <section class="system-section">
+            <h2><span class="icon"></span> Sistema Endócrino</h2>
+            <div class="doenca-item" data-title="Diabetes" data-info="Distúrbio onde o corpo não produz ou não usa a insulina corretamente. Causa níveis elevados de açúcar no sangue, o que pode danificar nervos, olhos e o sistema cardiovascular a longo prazo.">Diabetes Mellitus</div>
+            <div class="doenca-item" data-title="Hipotireoidismo" data-info="Baixa produção de hormônios pela glândula tireoide. Resulta em uma desaceleração do metabolismo, causando fadiga, ganho de peso, pele seca e sensibilidade ao frio.">Hipotireoidismo</div>
+            <div class="doenca-item" data-title="Hipertireoidismo" data-info="Produção excessiva de hormônios tireoidianos, acelerando o metabolismo. Sintomas incluem perda de peso rápida, batimentos cardíacos acelerados, ansiedade e tremores nas mãos.">Hipertireoidismo</div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Fontes:</strong> Harrison's Principles of Internal Medicine; Guyton and Hall Textbook of Medical Physiology.</p>
+    </footer>
+
+    <div id="popup-card" class="popup">
+        <h3 id="popup-title"></h3>
+        <hr>
+        <p id="popup-text"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
